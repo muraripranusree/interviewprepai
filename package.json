@@ -1,0 +1,12 @@
+{
+  "name": "interviewprep-ai",
+  "private": true,
+  "version": "1.0.0",
+  "description": "InterviewPrep AI — Full-stack placement and interview preparation platform",
+  "scripts": {
+    "install:frontend": "npm --prefix frontend install",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build:frontend": "npm --prefix frontend run build",
+    "preview:frontend": "npm --prefix frontend run preview"
+  }
+}
